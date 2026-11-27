@@ -19,4 +19,5 @@ group :jekyll_plugins do
   gem "jekyll-algolia"
   gem "jekyll-data"
   gem "jekyll-remote-theme"
+  gem "rexml"
 end
