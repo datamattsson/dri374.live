@@ -155,6 +155,9 @@ footer:
     - label: "Swag up on TeePublic"
       icon: "fa-solid fa-shirt"
       url: "https://swag.dri374.live"
+    - label: "Rate your machines on TierMaker"
+      icon: "fa-solid fa-table-cells"
+      url: "https://tiermaker.com/user/17798740"
 
 # Reading Files
 include:
